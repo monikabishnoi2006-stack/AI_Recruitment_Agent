@@ -127,3 +127,34 @@ Open the local URL displayed in the terminal.
 Course: Agentic AI for Enterprise  
 Institution: JK Lakshmipat University, Jaipur  
 Faculty Mentor: Dr. Devisha Arunadevi Tiwari
+## Dashboard Screenshots
+
+### 1. Recruitment Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 2. Candidate Ranking & Shortlisting
+![Candidate Ranking](screenshots/candidate-ranking.png)
+
+### 3. Top Candidates – Business Analyst
+![Business Analyst](screenshots/top-candidates-business.png)
+
+### 4. Top Candidates – Data Analyst
+![Data Analyst](screenshots/top-candidates-data.png)
+
+### 5. Top Candidates – Python Developer
+![Python Developer](screenshots/top-candidates-python.png)
+
+### 6. Candidate Screening Results
+![Screening Results](screenshots/candidate-screening-results.png)
+
+### 7. Candidate Match Score Comparison
+![Match Score Chart](screenshots/match-score-chart.png)
+
+### 8. Detailed Candidate Evaluation
+![Candidate Evaluation](screenshots/candidate-evaluation.png)
+
+### 9. AI Matching Analysis
+![AI Matching Analysis](screenshots/ai-matching-analysis.png)
+
+### 10. AI Recommendation
+![AI Recommendation](screenshots/ai-recommendation.png)
