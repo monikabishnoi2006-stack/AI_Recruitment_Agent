@@ -1,0 +1,314 @@
+[
+    {
+        "job_role": "Python Developer",
+        "candidate_name": "Rahul Sharma",
+        "match_percentage": 100.0,
+        "matched_skills": [
+            "python",
+            "sql",
+            "machine learning",
+            "data analysis",
+            "communication"
+        ],
+        "missing_skills": [],
+        "recommendation": {
+            "match_score": 100.0,
+            "recommendation": "Strong Match",
+            "message": "**Recommendation:**\n\nThis candidate received a strong match score due to their comprehensive skill set, including Python, SQL, Machine Learning, and Data Analysis, which are all required for the Python Developer role. They also demonstrate strong communication skills, a key requirement for this position. Their 2 years of experience and Bachelor's degree in Computer Science align well with the role's requirements.\n\n**Key Strengths:**\n- Comprehensive skill set covering all required areas.\n- Demonstrated proficiency in Python, SQL, Machine Learning, and Data Analysis.\n- Strong communication skills, essential for effective collaboration.\n\n**Important Concerns:**\n- While the candidate has the required skills, they may benefit from additional experience in project management or team collaboration, especially if they are expected to work in a team environment.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate is fully aligned with the required skills and experience for the Python Developer role. They possess the necessary technical skills (Python, SQL, Machine Learning, Data Analysis) and soft skills (Communication) as specified. The candidate's 2 years of experience matches the required 2 years of experience, and their Bachelor's degree in Computer Science aligns with the required Bachelor's degree in Computer Science or a related field.\n\n2. **Important Strengths:**\n   - Comprehensive skill set covering all required areas.\n   - Demonstrated proficiency in Python, SQL, Machine Learning, and Data Analysis.\n   - Strong communication skills, which is crucial for a Python Developer role.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - While the candidate has the required skills, they may benefit from additional experience in project management or team collaboration, especially if they are expected to work in a team environment."
+    },
+    {
+        "job_role": "Python Developer",
+        "candidate_name": "Priya Verma",
+        "match_percentage": 60.0,
+        "matched_skills": [
+            "sql",
+            "data analysis",
+            "communication"
+        ],
+        "missing_skills": [
+            "python",
+            "machine learning"
+        ],
+        "recommendation": {
+            "match_score": 60.0,
+            "recommendation": "Moderate Match",
+            "message": "**Recommendation for the Recruiter:**\n\nThis candidate received a moderate match score due to their strong background in SQL and data analysis, effective communication skills, and 2 years of relevant experience. They are a good fit for the role, but they need to improve their proficiency in Python programming and understanding of machine learning concepts. Their skills in SQL, data analysis, and communication are already aligned with the job requirements. Therefore, I recommend considering this candidate for roles that require a moderate level of Python and machine learning expertise, or suggest they continue their learning in these areas to be fully aligned with the job requirements.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has the necessary skills in SQL, data analysis, and communication, which are already matched with the job requirements. However, they are missing proficiency in Python and machine learning. Given their 2 years of experience and a Bachelor's degree in Computer Science, they are a good fit for the role, albeit with room for improvement in the areas of Python and machine learning.\n\n2. **Important Strengths:**\n   - Strong background in SQL and data analysis.\n   - Effective communication skills.\n   - 2 years of relevant experience.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Proficiency in Python programming.\n   - Understanding and application of machine learning concepts."
+    },
+    {
+        "job_role": "Python Developer",
+        "candidate_name": "Aman Mehta",
+        "match_percentage": 40.0,
+        "matched_skills": [
+            "sql",
+            "communication"
+        ],
+        "missing_skills": [
+            "python",
+            "machine learning",
+            "data analysis"
+        ],
+        "recommendation": {
+            "match_score": 40.0,
+            "recommendation": "Low Match",
+            "message": "**Recommendation:**\n\nThe candidate received a low match score due to a significant gap in skills such as Python, machine learning, and data analysis, which are essential for a Python Developer role. Despite strong communication skills and 2 years of relevant experience, the candidate lacks the necessary technical competencies. This mismatch suggests that the candidate may require additional training or mentorship in these areas to effectively perform the job. The candidate's communication skills are a key strength and could be leveraged in a team environment. However, the areas of Python proficiency, machine learning, and data analysis are critical for the role and should be addressed through further development.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has a strong foundation in SQL and communication skills, which are already matched with the job requirements. However, the candidate lacks proficiency in Python, machine learning, and data analysis, which are crucial for a Python Developer role. Given the candidate's 2 years of experience and a Bachelor's degree in Business Administration, they may require additional training or mentorship in these areas to meet the job requirements effectively.\n\n2. **Important Strengths:**\n   - Strong communication skills, which can be beneficial in a team environment.\n   - 2 years of relevant experience, which is within the required experience range.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Proficiency in Python programming.\n   - Knowledge and experience in machine learning and data analysis.\n   - Additional training or mentorship in these areas to bridge the gap between the candidate's current skill set and the job requirements."
+    },
+    {
+        "job_role": "Python Developer",
+        "candidate_name": "Neha Gupta",
+        "match_percentage": 40.0,
+        "matched_skills": [
+            "sql",
+            "data analysis"
+        ],
+        "missing_skills": [
+            "python",
+            "machine learning",
+            "communication"
+        ],
+        "recommendation": {
+            "match_score": 40.0,
+            "recommendation": "Low Match",
+            "message": "### Recommendation for the Recruiter\n\n**Candidate Evaluation:**\n- **Match Score:** 40.0%\n- **Match Category:** Low Match\n- **Matched Skills:** SQL, Data Analysis\n- **Missing Skills:** Python, Machine Learning, Communication\n\n**Brief Explanation of Suitability:**\nThe candidate has relevant skills in SQL and data analysis, which are already matched with the job requirements. However, they lack proficiency in Python, machine learning, and communication skills, which are essential for a Python Developer role. Given their fresher experience (0 years) and a Bachelor's degree in Business Administration, they may need additional training and experience to meet the job requirements.\n\n**Key Strengths:**\n- Basic skills in SQL and data analysis, which are already matched with the job requirements.\n\n**Important Concerns:**\n- **Python:** The candidate should focus on learning Python programming, as it is a core language for a Python Developer.\n- **Machine Learning:** Understanding and applying machine learning concepts will be crucial for their role.\n- **Communication:** Effective communication skills are important for working in a team and collaborating with other developers and stakeholders.\n\n### Recommendation for the Recruiter\n\nGiven the candidate's current skill set, which includes basic SQL and data analysis skills, they are a good fit for roles that require these foundational skills. However, they need significant improvement in Python programming, machine learning, and communication skills to be fully prepared for a Python Developer role. \n\n**Recommendation:**\n- **Training and Development:** Recommend the candidate for training programs focused on Python programming, machine learning, and communication skills. This will help them bridge the gap and better prepare them for the role.\n- **Supplemental Experience:** Suggest opportunities for the candidate to gain practical experience in Python and machine learning through internships or part-time projects. This will not only enhance their technical skills but also provide them with valuable industry experience.\n\nBy addressing these areas, the candidate can significantly improve their suitability for the role and be better prepared for their future career in Python development.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has relevant skills in SQL and data analysis, which are already matched. However, they lack proficiency in Python, machine learning, and communication skills, which are essential for a Python Developer role. Given their fresher experience (0 years) and a Bachelor's degree in Business Administration, they may need additional training and experience to meet the job requirements.\n\n2. **Important Strengths:**\n   - The candidate has basic skills in SQL and data analysis, which are already matched with the job requirements.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - **Python:** The candidate should focus on learning Python programming, which is a core language for a Python Developer.\n   - **Machine Learning:** Understanding and applying machine learning concepts will be crucial for their role.\n   - **Communication:** Effective communication skills are important for working in a team and collaborating with other developers and stakeholders."
+    },
+    {
+        "job_role": "Python Developer",
+        "candidate_name": "Rohan Singh",
+        "match_percentage": 40.0,
+        "matched_skills": [
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "machine learning",
+            "data analysis",
+            "communication"
+        ],
+        "recommendation": {
+            "match_score": 40.0,
+            "recommendation": "Low Match",
+            "message": "**Recommendation:**\n\nThe candidate received a low match score due to their lack of experience in machine learning, data analysis, and communication, which are critical for the Python Developer role. Despite having 1 year of experience in Python and SQL, they are lacking in areas that are essential for the job.\n\n**Key Strengths:**\n- The candidate has foundational experience in Python and SQL, indicating a basic understanding of the required technologies.\n- They have a Bachelor's degree in Information Technology, which is relevant to the role.\n\n**Important Concerns:**\n- The candidate needs to develop skills in machine learning, data analysis, and communication. These areas are crucial for effective collaboration and project success.\n- They should focus on acquiring knowledge and practical experience in these areas to bridge the gap and meet the job requirements.\n\n**Recommendation:**\nGiven the candidate's foundational skills in Python and SQL, it is recommended that they receive additional training in machine learning, data analysis, and communication. This will help them better align with the job requirements and contribute effectively to the team.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has the necessary skills in Python and SQL, which are essential for the Python Developer role. However, they lack experience in machine learning, data analysis, and communication, which are critical for the job. Given their 1 year of experience, they may need additional training or mentorship in these areas.\n\n2. **Important Strengths:**\n   - The candidate has 1 year of experience in Python and SQL, indicating a foundational understanding of the required technologies.\n   - They have a Bachelor's degree in Information Technology, which is a relevant educational background.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Machine Learning: The candidate should focus on acquiring knowledge and practical experience in machine learning algorithms and techniques.\n   - Data Analysis: They need to develop skills in data analysis, including data preprocessing, statistical analysis, and data visualization.\n   - Communication: Effective communication skills are crucial for working in a team environment and for presenting project results. The candidate should work on improving their ability to communicate technical concepts clearly and effectively."
+    },
+    {
+        "job_role": "Data Analyst",
+        "candidate_name": "Rahul Sharma",
+        "match_percentage": 60.0,
+        "matched_skills": [
+            "sql",
+            "data analysis",
+            "communication"
+        ],
+        "missing_skills": [
+            "excel",
+            "power bi"
+        ],
+        "recommendation": {
+            "match_score": 60.0,
+            "recommendation": "Moderate Match",
+            "message": "**Recommendation for the Recruiter:**\n\nThis candidate received a moderate match score due to their strong foundational skills in SQL, data analysis, and communication, which are essential for a Data Analyst role. They have 2 years of experience, slightly above the required 1 year. Their skills in Python, machine learning, and data analysis are relevant and complementary to the role. Their communication skills are also a strong point.\n\n**Key Strengths:**\n- Strong foundational skills in SQL, data analysis, and communication.\n- Relevant experience in Python, machine learning, and data analysis.\n- Demonstrated ability to communicate effectively.\n\n**Important Concerns:**\n- Missing skills in Excel proficiency, which is critical for data analysis and reporting.\n- Lack of experience with Power BI, a valuable tool for data visualization and presentation.\n\nThese areas can be addressed through additional training or by pairing the candidate with experienced colleagues who can mentor them.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has strong foundational skills in SQL, data analysis, and communication, which are essential for a Data Analyst role. They have 2 years of experience, which is slightly above the required 1 year. The candidate's skills in Python, machine learning, and data analysis are relevant and complementary to the role. Their experience in communication is also a strong point.\n\n2. **Important Strengths:**\n   - Strong foundational skills in SQL, data analysis, and communication.\n   - Relevant experience in Python, machine learning, and data analysis.\n   - Demonstrated ability to communicate effectively.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Excel proficiency is missing, which is a critical tool for data analysis and reporting.\n   - Experience with Power BI is lacking, which is a valuable tool for data visualization and presentation.\n\nThese areas can be addressed through additional training or by pairing the candidate with experienced colleagues who can mentor them."
+    },
+    {
+        "job_role": "Data Analyst",
+        "candidate_name": "Priya Verma",
+        "match_percentage": 100.0,
+        "matched_skills": [
+            "excel",
+            "sql",
+            "power bi",
+            "data analysis",
+            "communication"
+        ],
+        "missing_skills": [],
+        "recommendation": {
+            "match_score": 100.0,
+            "recommendation": "Strong Match",
+            "message": "**Recommendation for the Recruiter:**\n\nThis candidate received a strong match score of 100%, indicating a strong alignment with the required skills and experience. They excel in Excel, SQL, Power BI, data analysis, and communication, which are essential for a Data Analyst role. Their 2 years of experience, while slightly above the required 1 year, does not significantly detract from their suitability. Key strengths include their proficiency in Excel, SQL, and Power BI, comprehensive data analysis skills, and effective communication abilities. Areas where they might need improvement include their experience level and a degree in Statistics or a related field, though this is not a major concern given their current experience. Overall, this candidate is well-suited for the role and could be a strong addition to the team.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has a strong background in the required skills including Excel, SQL, Power BI, data analysis, and communication. They have 2 years of experience, which is slightly above the required 1 year. The candidate's education is a Bachelor's degree, which aligns with the required Bachelor's degree in Statistics or a related field. Therefore, the candidate is well-suited for the role, especially given their experience in the required skills.\n\n2. **Important Strengths:**\n   - Strong proficiency in Excel, SQL, and Power BI, which are crucial tools for a Data Analyst.\n   - Comprehensive data analysis skills.\n   - Effective communication abilities, which are essential for conveying insights and collaborating with stakeholders.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - The candidate's experience is slightly above the required 1 year, which might not be a significant issue but could be a point of discussion during the interview process.\n   - While the candidate has a Bachelor's degree, a degree in Statistics or a related field would be beneficial for a more specialized role. However, given their current experience, this is not a major concern."
+    },
+    {
+        "job_role": "Data Analyst",
+        "candidate_name": "Aman Mehta",
+        "match_percentage": 80.0,
+        "matched_skills": [
+            "excel",
+            "sql",
+            "power bi",
+            "communication"
+        ],
+        "missing_skills": [
+            "data analysis"
+        ],
+        "recommendation": {
+            "match_score": 80.0,
+            "recommendation": "Strong Match",
+            "message": "**Recommendation:**\n\nThis candidate received a strong match score of 80.0%, categorized as a \"Strong Match.\" They possess strong skills in Excel, SQL, and Power BI, as well as effective communication skills, which are highly relevant to the job requirements. Their relevant educational background in Business Administration is also a positive factor. However, they lack experience and skills in data analysis, which is a critical requirement for the role. \n\n**Key Strengths:**\n- Strong proficiency in Excel, SQL, and Power BI.\n- Effective communication skills.\n- Relevant educational background in Business Administration.\n\n**Important Concerns:**\n- Missing data analysis skills, a critical requirement for the role.\n\n**Recommendation:**\nGiven the candidate's strong skills in Excel, SQL, and Power BI, as well as their effective communication skills, they are a strong fit for the role. However, their lack of data analysis skills is a critical gap. I recommend the recruiter consider providing the candidate with additional training or experience in data analysis to ensure they are fully prepared for the role.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has strong skills in Excel, SQL, Power BI, and communication, which are already aligned with the job requirements. They have 2 years of experience, which is slightly above the required 1 year. The candidate's education in a related field (Business Administration) is also a positive factor. However, they lack experience and skills in data analysis, which is a critical requirement for the role.\n\n2. **Important Strengths:**\n   - Strong proficiency in Excel, SQL, and Power BI.\n   - Effective communication skills.\n   - Relevant educational background in Business Administration.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Data analysis skills are missing, which is a critical requirement for the role.\n   - The candidate should seek additional training or experience in data analysis to meet the job requirements."
+    },
+    {
+        "job_role": "Data Analyst",
+        "candidate_name": "Neha Gupta",
+        "match_percentage": 60.0,
+        "matched_skills": [
+            "excel",
+            "sql",
+            "data analysis"
+        ],
+        "missing_skills": [
+            "power bi",
+            "communication"
+        ],
+        "recommendation": {
+            "match_score": 60.0,
+            "recommendation": "Moderate Match",
+            "message": "### Recommendation for the Candidate\n\n**Why this candidate received this recommendation:**\nThe candidate scored 60% in the matching assessment, indicating a moderate fit for the role. They possess foundational skills in Excel, SQL, and data analysis, which are crucial for a Data Analyst position. However, their proficiency in Power BI and communication skills is lacking, which are essential for effective data presentation and stakeholder engagement.\n\n**Key Strengths:**\n- The candidate has a Bachelor's degree in Business Administration, providing a strong foundation in business contexts and requirements.\n- They are a fresher with 0 years of experience, making them adaptable and open to learning new tools and methodologies.\n\n**Important Concerns:**\n- The candidate needs to improve their proficiency in Power BI to enhance their data visualization and reporting capabilities.\n- They should develop better communication skills to effectively convey data insights and recommendations to stakeholders.\n\n### Recommendation for the Recruiter\n\nGiven the candidate's moderate match score and the identified areas for improvement, I recommend that the recruiter consider the following points during the interview process:\n- **Power BI:** During the interview, focus on assessing the candidate's ability to use Power BI and their understanding of data visualization best practices.\n- **Communication:** Evaluate the candidate's ability to communicate data insights clearly and effectively, including their capacity to present findings and recommendations to stakeholders.\n\nEncourage the candidate to showcase their experience with Excel, SQL, and data analysis, while also highlighting their potential for learning and adapting to new tools and methodologies.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has the necessary foundational skills in Excel, SQL, and data analysis, which are essential for a Data Analyst role. However, they lack proficiency in Power BI and communication skills, which are important for effectively presenting data insights and collaborating with stakeholders.\n\n2. **Important Strengths:**\n   - The candidate has a Bachelor's degree in Business Administration, which provides a solid foundation for understanding business contexts and requirements.\n   - They are a fresher with 0 years of experience, which can be seen as a potential asset as they are likely to be more adaptable and open to learning new tools and methodologies.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - **Power BI:** The candidate should focus on learning Power BI to enhance their data visualization and reporting capabilities.\n   - **Communication:** They need to develop better communication skills to effectively convey data insights and recommendations to stakeholders."
+    },
+    {
+        "job_role": "Data Analyst",
+        "candidate_name": "Rohan Singh",
+        "match_percentage": 20.0,
+        "matched_skills": [
+            "sql"
+        ],
+        "missing_skills": [
+            "excel",
+            "power bi",
+            "data analysis",
+            "communication"
+        ],
+        "recommendation": {
+            "match_score": 20.0,
+            "recommendation": "Low Match",
+            "message": "### Recommendation for the Recruiter\n\n**Candidate Evaluation:**\nThe candidate has demonstrated strong SQL skills, which are essential for the Data Analyst role. However, they lack proficiency in Excel, Power BI, data analysis, and communication skills. Given their 1 year of experience, further training and experience in these areas are necessary to meet the job requirements.\n\n**Key Strengths:**\n- Strong SQL skills, a critical requirement for the role.\n\n**Important Concerns:**\n- Lack of proficiency in Excel and Power BI, which are widely used in data analysis and reporting.\n- Insufficient data analysis skills, which are crucial for a Data Analyst.\n- Limited communication skills, which can hinder effective collaboration and stakeholder engagement.\n\n**Recommendation:**\nGiven the candidate's strong SQL skills, it is recommended to provide targeted training and experience in Excel, Power BI, data analysis, and communication. This will help bridge the gap and better prepare the candidate for the role.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has strong SQL skills, which is a key requirement for the Data Analyst role. However, they lack proficiency in Excel, Power BI, data analysis, and communication skills, which are essential for the position. Given their 1 year of experience, they have shown potential in their current role, but further training and experience in the required areas are necessary to meet the job requirements.\n\n2. **Important Strengths:**\n   - Strong SQL skills, which is a critical skill for data analysis.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Excel and Power BI: These tools are widely used in data analysis and reporting, and proficiency in these areas would greatly enhance their ability to perform the job effectively.\n   - Data Analysis: Understanding and applying data analysis techniques is crucial for a Data Analyst role.\n   - Communication: Effective communication skills are important for collaborating with stakeholders and presenting findings to non-technical audiences."
+    },
+    {
+        "job_role": "Business Analyst",
+        "candidate_name": "Rahul Sharma",
+        "match_percentage": 40.0,
+        "matched_skills": [
+            "sql",
+            "communication"
+        ],
+        "missing_skills": [
+            "excel",
+            "power bi",
+            "leadership"
+        ],
+        "recommendation": {
+            "match_score": 40.0,
+            "recommendation": "Low Match",
+            "message": "**Recommendation for the Recruiter:**\n\nBased on the candidate's match score of 40.0%, the candidate is considered a low match for the role. Despite strong skills in SQL and communication, the candidate lacks proficiency in Excel, Power BI, and leadership, which are critical for the job. However, the candidate's experience in Python and data analysis is a strong asset. Given the candidate's 2 years of experience, they can potentially catch up with the required skills with additional training and support. Key strengths include their strong background in SQL and data analysis, effective communication skills, and proficiency in machine learning. Important concerns are the candidate's gaps in Excel, Power BI, and leadership skills, which are crucial for the role.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has strong skills in SQL, communication, and machine learning, which are already aligned with the job requirements. However, the candidate lacks skills in Excel, Power BI, and leadership, which are important for the role. Despite this, the candidate's experience in Python and data analysis is a strong asset. Given the candidate's 2 years of experience, they can potentially catch up with the required skills with additional training and support.\n\n2. **Important Strengths:**\n   - Strong background in SQL and data analysis.\n   - Effective communication skills.\n   - Proficiency in machine learning, which can be beneficial for data-driven insights.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Excel and Power BI skills are crucial for data visualization and report creation.\n   - Leadership skills are necessary for managing projects and team interactions, especially in a business analyst role."
+    },
+    {
+        "job_role": "Business Analyst",
+        "candidate_name": "Priya Verma",
+        "match_percentage": 80.0,
+        "matched_skills": [
+            "excel",
+            "sql",
+            "power bi",
+            "communication"
+        ],
+        "missing_skills": [
+            "leadership"
+        ],
+        "recommendation": {
+            "match_score": 80.0,
+            "recommendation": "Strong Match",
+            "message": "**Recommendation:**\n\nThe candidate received a strong match score of 80.0%, categorized as a \"Strong Match.\" They possess strong foundational skills in Excel, SQL, and Power BI, which are essential for a Business Analyst role. Their communication and collaboration skills are also commendable, facilitating effective stakeholder interaction and team collaboration. However, they lack leadership experience, which is a significant requirement for the role. \n\n**Key Strengths:**\n- Proficient in Excel, SQL, and Power BI.\n- Strong communication and collaboration skills.\n- 2 years of relevant experience.\n\n**Important Concerns:**\n- Lacks leadership experience, which is a requirement for the role.\n\n**Recommendation:**\nGiven their strong technical skills and relevant experience, this candidate would be a valuable addition to the team. However, their leadership gap necessitates further development. I recommend focusing on leadership training and development to ensure they are well-prepared for the role.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has strong foundational skills in Excel, SQL, and Power BI, which are essential for a Business Analyst role. They also possess good communication and collaboration skills, which are crucial for effectively working with stakeholders and team members. However, they lack leadership experience, which is a significant gap given the job requirements.\n\n2. **Important Strengths:**\n   - Proficiency in Excel, SQL, and Power BI.\n   - Strong communication and collaboration skills.\n   - 2 years of relevant experience.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Leadership skills are lacking, which is a requirement for the role. Developing these skills could be a focus area for further training and development."
+    },
+    {
+        "job_role": "Business Analyst",
+        "candidate_name": "Aman Mehta",
+        "match_percentage": 100.0,
+        "matched_skills": [
+            "excel",
+            "sql",
+            "power bi",
+            "communication",
+            "leadership"
+        ],
+        "missing_skills": [],
+        "recommendation": {
+            "match_score": 100.0,
+            "recommendation": "Strong Match",
+            "message": "**Recommendation for the Recruiter:**\n\nThis candidate received a strong match score due to their comprehensive skill set in Excel, SQL, Power BI, effective communication, and leadership. They have 2 years of relevant experience, which is above the required 1 year, and their educational background in Business Administration aligns well with the role. Their strong technical skills and soft skills make them a suitable candidate.\n\n**Key Strengths:**\n- Strong technical skills in Excel, SQL, and Power BI.\n- Effective communication and leadership abilities.\n- Relevant educational background in Business Administration.\n\n**Important Concerns:**\n- The candidate has more experience than required (2 years vs 1 year), which might indicate a lack of specific industry experience. They should demonstrate how their experience can be applied to the specific needs of the organization.\n- While their skills are strong, they might benefit from gaining more industry-specific knowledge and understanding of the organization's specific needs and challenges.\n\nOverall, the candidate is well-suited for the role, but their industry-specific experience and knowledge could be further developed to ensure a strong fit for the organization.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of the Candidate's Suitability:**\n   The candidate has the required skills in Excel, SQL, Power BI, communication, and leadership, which are essential for a Business Analyst role. They have 2 years of experience, which is above the required 1 year. Their educational background in Business Administration also aligns well with the job requirements. They possess a strong foundation in the required technical skills and soft skills, making them a suitable candidate for the role.\n\n2. **Important Strengths:**\n   - Strong technical skills in Excel, SQL, and Power BI.\n   - Effective communication and leadership abilities.\n   - Relevant educational background in Business Administration.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - The candidate has more experience than required (2 years vs 1 year). This might be seen as an advantage, but it could also indicate that they may not have the specific industry experience required for the role. They may need to demonstrate how their experience can be applied to the specific needs of the organization.\n   - While their skills are strong, they might benefit from gaining more industry-specific knowledge and understanding of the organization's specific needs and challenges."
+    },
+    {
+        "job_role": "Business Analyst",
+        "candidate_name": "Neha Gupta",
+        "match_percentage": 40.0,
+        "matched_skills": [
+            "excel",
+            "sql"
+        ],
+        "missing_skills": [
+            "power bi",
+            "communication",
+            "leadership"
+        ],
+        "recommendation": {
+            "match_score": 40.0,
+            "recommendation": "Low Match",
+            "message": "**Recommendation for the Recruiter:**\n\nThe candidate received a low match score due to a lack of proficiency in Power BI, communication, and leadership skills, which are crucial for a Business Analyst role. Despite having foundational skills in Excel and SQL, they lack the advanced tools and interpersonal skills necessary for effective data analysis and project management.\n\n**Key Strengths:**\n- The candidate has a Bachelor's degree in Business Administration, providing a strong educational foundation.\n- They have fresher experience, which can be beneficial for quick learning and adaptation to new tools and methodologies.\n\n**Important Concerns:**\n- The candidate needs to develop their Power BI skills to enhance data visualization and reporting.\n- They should improve their communication skills to better convey data insights and recommendations to stakeholders.\n- Leadership skills are essential for managing projects and teams, which the candidate should be encouraged to develop.\n\nGiven these considerations, it is recommended to provide training in Power BI and communication, and to encourage the development of leadership skills.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has the necessary foundational skills in Excel and SQL, which are essential for a Business Analyst role. However, they lack proficiency in Power BI, communication, and leadership skills, which are crucial for effectively analyzing and presenting data, and for leading projects or teams.\n\n2. **Important Strengths:**\n   - The candidate has a Bachelor's degree in Business Administration, which is a strong educational foundation for a Business Analyst role.\n   - They have a fresher experience, which can be beneficial for learning and adapting quickly to new tools and methodologies.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - **Power BI:** The candidate should be trained in Power BI to enhance their data visualization and reporting skills.\n   - **Communication:** They need to develop better communication skills to effectively convey data insights and recommendations to stakeholders.\n   - **Leadership:** Given the role's responsibilities, the candidate should be encouraged to develop leadership skills to manage projects and teams, if applicable."
+    },
+    {
+        "job_role": "Business Analyst",
+        "candidate_name": "Rohan Singh",
+        "match_percentage": 20.0,
+        "matched_skills": [
+            "sql"
+        ],
+        "missing_skills": [
+            "excel",
+            "power bi",
+            "communication",
+            "leadership"
+        ],
+        "recommendation": {
+            "match_score": 20.0,
+            "recommendation": "Low Match",
+            "message": "**Recommendation:**\n\nThe candidate received a low match score due to a lack of proficiency in Excel, Power BI, communication, and leadership skills, despite having relevant SQL skills. They have experience in Python, Java, HTML, and CSS, which can be beneficial for data analysis and presentation. Their Bachelor's degree in Information Technology is also relevant to the role.\n\n**Key Strengths:**\n- Relevant SQL skills.\n- Experience with Python, Java, HTML, and CSS.\n\n**Important Concerns:**\n- Lack of proficiency in Excel, Power BI, communication, and leadership skills.\n- These areas are crucial for effective data analysis and stakeholder communication.\n\n**Recommendation:**\nGiven the candidate's relevant SQL skills and experience with other technologies, they are a strong fit for the role. However, their gaps in Excel, Power BI, communication, and leadership skills are important areas for improvement. Encourage them to develop these skills to better align with the role's expectations.",
+            "final_decision": "Human recruiter review required"
+        },
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has relevant skills in SQL, which is a key requirement for the Business Analyst role. However, they lack proficiency in Excel, Power BI, communication, and leadership skills, which are essential for effectively analyzing business data and presenting findings to stakeholders.\n\n2. **Important Strengths:**\n   - The candidate has experience in Python, Java, HTML, and CSS, which can be beneficial for data analysis and presentation.\n   - They have a Bachelor's degree in Information Technology, which is relevant to the role.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Excel and Power BI skills are crucial for data analysis and reporting. The candidate should be encouraged to develop these skills to enhance their ability to work with business data.\n   - Communication skills are important for effectively conveying insights and recommendations to stakeholders. The candidate should seek opportunities to improve their communication abilities.\n   - Leadership skills are not explicitly required for a Business Analyst role, but they can be beneficial in managing projects or collaborating with other departments. The candidate should consider developing these skills to better align with the role's expectations."
+    }
+]

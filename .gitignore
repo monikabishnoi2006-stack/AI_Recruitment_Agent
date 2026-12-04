@@ -1,0 +1,22 @@
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Generated temporary files
+*.log
+.DS_Store
+
+# Keep project output files only if needed

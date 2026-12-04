@@ -1,0 +1,15 @@
+Rahul Sharma
+Email: rahul.sharma@example.com
+
+PROFILE:
+Python Developer with 2 years of experience in software development and data-related projects.
+
+EDUCATION:
+Bachelor's degree in Computer Science.
+
+SKILLS:
+Python, SQL, Machine Learning, Data Analysis, Communication.
+
+EXPERIENCE:
+Python Developer, 2 years.
+Worked on Python applications, SQL queries and basic machine-learning tasks.

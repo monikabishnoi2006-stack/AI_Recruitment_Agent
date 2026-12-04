@@ -1,0 +1,15 @@
+Rohan Singh
+Email: rohan.singh@example.com
+
+PROFILE:
+Junior software developer with 1 year of experience.
+
+EDUCATION:
+Bachelor's degree in Information Technology.
+
+SKILLS:
+Python, SQL, Java, HTML, CSS.
+
+EXPERIENCE:
+Junior Developer, 1 year.
+Worked on basic programming tasks and database queries.

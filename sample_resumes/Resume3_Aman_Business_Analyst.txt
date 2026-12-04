@@ -1,0 +1,15 @@
+Aman Mehta
+Email: aman.mehta@example.com
+
+PROFILE:
+Business Analyst with 2 years of experience supporting reporting and team coordination.
+
+EDUCATION:
+Bachelor's degree in Business Administration.
+
+SKILLS:
+Excel, Power BI, SQL, Communication, Leadership.
+
+EXPERIENCE:
+Business Analyst, 2 years.
+Prepared business reports, coordinated with teams and supported project activities.

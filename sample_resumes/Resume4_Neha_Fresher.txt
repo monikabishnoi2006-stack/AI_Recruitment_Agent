@@ -1,0 +1,15 @@
+Neha Gupta
+Email: neha.gupta@example.com
+
+PROFILE:
+Recent graduate seeking an entry-level data-related role.
+
+EDUCATION:
+Bachelor's degree in Business Administration.
+
+SKILLS:
+Excel, SQL, Data Analysis.
+
+EXPERIENCE:
+Fresher. No full-time work experience.
+Completed academic assignments involving spreadsheets and basic data analysis.

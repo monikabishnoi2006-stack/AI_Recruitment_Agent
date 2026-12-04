@@ -1,0 +1,15 @@
+Priya Verma
+Email: priya.verma@example.com
+
+PROFILE:
+Data Analyst with 2 years of experience preparing reports and analysing business data.
+
+EDUCATION:
+Bachelor's degree in Statistics.
+
+SKILLS:
+Excel, SQL, Power BI, Data Analysis, Communication.
+
+EXPERIENCE:
+Data Analyst, 2 years.
+Prepared dashboards, cleaned datasets and presented findings to internal teams.

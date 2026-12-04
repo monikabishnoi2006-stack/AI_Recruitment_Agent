@@ -1,0 +1,47 @@
+{
+    "job_analysis": {
+        "job_role": "Python Developer",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Machine Learning",
+            "Communication",
+            "Data Analysis"
+        ],
+        "education": [
+            "Bachelor's degree"
+        ],
+        "experience_required": "2 years"
+    },
+    "candidate_screening": {
+        "candidate_name": "Rahul Sharma",
+        "skills": [
+            "Python",
+            "SQL"
+        ],
+        "experience": "2 years",
+        "education": [
+            "Bachelor's degree"
+        ],
+        "email": "rahul@gmail.com"
+    },
+    "candidate_matching": {
+        "matched_skills": [
+            "python",
+            "sql"
+        ],
+        "missing_skills": [
+            "machine learning",
+            "communication",
+            "data analysis"
+        ],
+        "match_percentage": 40.0,
+        "llm_analysis": "1. **Brief Explanation of Suitability:**\n   The candidate has the necessary skills in Python and SQL, which are essential for the Python Developer role. Given the 2 years of experience match the required 2 years of experience, the candidate is suitable for the position. However, the candidate lacks skills in machine learning, communication, and data analysis, which are important for the role.\n\n2. **Important Strengths:**\n   - The candidate has 2 years of relevant experience in Python and SQL, which is a strong foundation for the role.\n\n3. **Areas Where the Candidate Needs Improvement:**\n   - Machine Learning: The candidate should gain knowledge and experience in machine learning to enhance their skill set.\n   - Communication: Effective communication skills are crucial for collaborating with cross-functional teams. The candidate should focus on improving their communication abilities.\n   - Data Analysis: Understanding and applying data analysis techniques can help the candidate better interpret and utilize data, which is beneficial for their role."
+    },
+    "recommendation": {
+        "match_score": 40.0,
+        "recommendation": "Low Match",
+        "message": "**Recommendation:**\n\nThis candidate received a low match score due to their missing skills in machine learning, communication, and data analysis. Despite having 2 years of relevant experience in Python and SQL, which are essential for the role, they lack the necessary skills in these areas. \n\n**Key Strengths:**\n- The candidate has 2 years of relevant experience in Python and SQL, which is a strong foundation.\n\n**Important Concerns:**\n- Machine Learning: The candidate should gain knowledge and experience in this area to be more competitive.\n- Communication: Effective communication skills are crucial for collaboration, and the candidate should focus on improving these skills.\n- Data Analysis: Understanding data analysis techniques can enhance their ability to interpret and utilize data effectively.\n\n**Recommendation:**\nGiven the candidate's existing skills in Python and SQL, and their relevant experience, they are a good fit for the role. However, to bridge the gap in their missing skills, we recommend that the candidate invest in additional training and experience in machine learning, communication, and data analysis. This will help them better align with the requirements of the Python Developer role.",
+        "final_decision": "Human recruiter review required"
+    }
+}
